@@ -1,0 +1,49 @@
+/* Styles for Task component */
+
+.task-accordion {
+	width: 100%;
+	margin: 0.5rem 0;
+}
+
+.task-item .accordion-button {
+	background: #f8f9fa;
+	border-radius: 6px;
+	color: #212529;
+	font-weight: 600;
+}
+
+.task-item .accordion-body {
+	background: #ffffff;
+	border: 1px solid #eee;
+	border-top: none;
+	padding: 0.75rem 1rem;
+}
+
+.task-buttons {
+	display: flex;
+	gap: 0.5rem;
+	justify-content: flex-end;
+	align-items: center;
+}
+
+.task-buttons .btn {
+	padding: 0.25rem 0.6rem;
+	font-size: 0.9rem;
+}
+
+/* Small visual tweaks for different states */
+.btn-success {
+	background-color: #28a745;
+	border-color: #28a745;
+}
+.btn-danger {
+	background-color: #dc3545;
+	border-color: #dc3545;
+}
+
+@media (max-width: 576px) {
+	.task-buttons {
+		justify-content: center;
+		flex-wrap: wrap;
+	}
+}
