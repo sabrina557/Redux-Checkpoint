@@ -14,21 +14,22 @@ const Task = ({task}) => {
           <Accordion.Item key={String(task.id)} eventKey={String(task.id)}>
             <Accordion.Header> <h3 style ={task.isDone ? {textDecoration: "line-through"} : {}}>{task.description}</h3></Accordion.Header>
             <Accordion.Body>
-              <div>
-              <EditTask task={task}/>
-                <Button variant="success" className='mx-1' onClick={() => dispatch(doneTask(task.id))}>Done</Button>
-                
-                <Button
-                  variant="danger"
-                  className='mx-1'
-                  onClick={() => dispatch(deleteTask(task.id))}
-                >
-                  Delete
-                </Button>
-                <Button variant="primary" className='mx-1' onClick={() => dispatch(doneTask(task.id))}>
-                  {task.isDone ? "UnDone" : "Done"}
-                 </Button>
-              </div>
+            <div>
+  <EditTask task={task}/>
+
+  <Button
+    variant="danger"
+    className='mx-1'
+    onClick={() => dispatch(deleteTask(task.id))}
+  >
+    Delete
+  </Button>
+
+  <Button variant="primary" className='mx-1' onClick={() => dispatch(doneTask(task.id))}>
+    {task.isDone ? "UnDone" : "Done"}
+  </Button>
+</div>
+
             </Accordion.Body>
           </Accordion.Item>
         

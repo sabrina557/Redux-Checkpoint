@@ -47,7 +47,7 @@ return (
           </Form>
         </Modal.Body>
         <Modal.Footer>
-          <Button variant="secondary" onClick={handleClose} className='mx-1'>
+          <Button variant="success" onClick={handleClose} className='mx-1'>
             Close
           </Button>
           <Button variant="success" className='mx-1' onClick={handleEditTask} >

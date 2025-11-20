@@ -27,7 +27,7 @@ const AddTask = () => {
     
         </Form.Group>
        
-      <Button variant="primary" type="submit" className='col-4' style={{ width: "100px", height: "35px" }}>Submit form</Button>
+      <Button variant="primary" type="submit" className='col-4' style={{ width: "100px", height: "35px" }}>Add</Button>
     </Form>
 
 

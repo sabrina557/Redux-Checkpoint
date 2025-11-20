@@ -1,0 +1,48 @@
+/* AddTask Component Styles - Clean Form Layout */
+
+.addtask-container {
+	margin-bottom: var(--space-lg, 32px);
+}
+
+/* Form styling */
+.addtask-container form {
+	background: var(--bg-surface, #ffffff);
+	border: 1px solid var(--border-subtle, rgba(15, 23, 42, 0.06));
+	border-radius: 12px;
+	padding: var(--space-lg, 32px);
+	box-shadow: var(--shadow-sm, 0 2px 8px rgba(15, 23, 42, 0.04));
+	transition: box-shadow 0.2s ease;
+}
+
+.addtask-container form:hover {
+	box-shadow: var(--shadow-md, 0 4px 16px rgba(15, 23, 42, 0.06));
+}
+
+.addtask-container .row {
+	display: flex;
+	gap: var(--space-md, 20px);
+	align-items: stretch;
+	flex-wrap: wrap;
+}
+
+.addtask-container .form-control {
+	flex: 1;
+	min-width: 250px;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+	.addtask-container form {
+		padding: var(--space-md, 20px);
+	}
+	
+	.addtask-container .row {
+		flex-direction: column;
+	}
+	
+	.addtask-container .form-control {
+		min-width: 100%;
+	}
+}
+
+
